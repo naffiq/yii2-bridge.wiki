@@ -4,7 +4,11 @@ Welcome to the yii2-bridge wiki!
 
 ## Basics:
 
-`TODO: Describe basics`
+`TODO: Create basic contents scheme`
+
+## Advanced:
+
+`Todo: Create advanced contents scheme`
 
 ## Features
 
