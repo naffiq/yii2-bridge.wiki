@@ -5,6 +5,7 @@ Welcome to the yii2-bridge wiki!
 ## Basics:
 
 - [Setup](Setup)
+- [Module configuration](Module-configuration)
 - [Creating admin sub-modules](Creating-admin-sub-modules)
 - Bridge Gii
 - Custom ActiveForm and ActiveField
