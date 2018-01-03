@@ -4,11 +4,17 @@ Welcome to the yii2-bridge wiki!
 
 ## Basics:
 
-`TODO: Create basic contents scheme`
+- Setup
+- Creating admin sub-modules
+- Updated Gii
+- Custom ActiveForm and ActiveField
+- Menu setup
+- Settings
 
 ## Advanced:
 
-`Todo: Create advanced contents scheme`
+- Users
+- CRUD Menu
 
 ## Features
 
