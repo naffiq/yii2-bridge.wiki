@@ -17,3 +17,5 @@ Then run migrations with single command:
 ```bash
 $ ./vendor/bin/bridge-install
 ```
+
+More on project page [naffiq/yii2-app-bridge](https://github.com/naffiq/yii2-app-bridge)
