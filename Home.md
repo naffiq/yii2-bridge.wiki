@@ -6,7 +6,7 @@ Welcome to the yii2-bridge wiki!
 
 - [Setup](Setup)
 - Creating admin sub-modules
-- Updated Gii
+- Bridge Gii
 - Custom ActiveForm and ActiveField
 - Menu setup
 - Settings
