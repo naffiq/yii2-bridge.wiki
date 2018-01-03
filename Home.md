@@ -15,6 +15,7 @@ Welcome to the yii2-bridge wiki!
 
 - Users
 - CRUD Menu
+- Bridge's bootstrap process
 
 ## Features
 
